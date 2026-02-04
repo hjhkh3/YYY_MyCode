@@ -1,0 +1,38 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# Logs & outputs
+*.log
+runs/
+outputs/
+checkpoints/
+weights/
+wandb/
+tensorboard/
+*.pt
+*.pth
+*.ckpt
+
+# Data
+data/
+datasets/
+*.h5
+*.npz
+*.npy
+*.pkl
+*.zip
+*.tar
+*.tar.gz
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+EOF
