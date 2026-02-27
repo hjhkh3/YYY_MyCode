@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Copyright (c) Megvii Inc. All rights reserved.
-
+#需要用到的基础代码封装
 from .allreduce_norm import *
 from .boxes import *
 from .checkpoint import load_ckpt, save_checkpoint

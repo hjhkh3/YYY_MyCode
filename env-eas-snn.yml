@@ -1,0 +1,45 @@
+name: eas-snn
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  # Core
+  - python=3.10
+  - pip
+
+  # PyTorch stack (CUDA 12.1). Requires a compatible NVIDIA driver (>= 530).
+  - pytorch=2.1.1
+  - torchvision=0.16.1
+  - torchaudio=2.1.1
+  - pytorch-cuda=12.1
+
+  # Scientific stack
+  - numpy>=1.24,<2
+  - scipy>=1.11,<1.12
+  - h5py=3.8
+  - matplotlib
+  - ninja
+  - tabulate
+  - psutil
+  - tensorboard=2.12.*
+
+  # CV / datasets
+  - opencv  # uses system-friendly conda build
+  - pycocotools>=2.0.2
+  - einops=0.8.0
+  - onnx=1.15.0
+
+  # Optional nice-to-haves (safe to remove)
+  - jupyterlab
+
+  - pip:
+      # pip-only or preferred-from-pip packages
+      - spikingjelly==0.0.0.0.14
+      - onnx-simplifier==0.4.10
+      - thop==0.1.1.post2209072238
+
+# If your driver only supports CUDA 11.8, you can switch the above to:
+#   pytorch=2.1.1, torchvision=0.16.1, torchaudio=2.1.1, pytorch-cuda=11.8
+# keeping the rest unchanged.

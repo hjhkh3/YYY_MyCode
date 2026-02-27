@@ -21,15 +21,7 @@ tensorboard/
 *.ckpt
 
 # Data
-data/
-datasets/
-*.h5
-*.npz
-*.npy
-*.pkl
-*.zip
-*.tar
-*.tar.gz
+
 
 # OS / editor
 .DS_Store

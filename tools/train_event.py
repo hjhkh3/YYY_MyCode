@@ -25,7 +25,7 @@ import torch.backends.cudnn as cudnn
 
 from yolox.core import launch
 from yolox.exp import Exp, check_exp_value, get_exp, BaseExp
-from yolox.utils import configure_module, configure_nccl, configure_omp, get_num_devices
+from utils import configure_module, configure_nccl, configure_omp, get_num_devices
 
 
 def make_parser():
